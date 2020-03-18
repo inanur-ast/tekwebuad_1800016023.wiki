@@ -37,5 +37,6 @@ Available OS Memory: 8062MB RAM
 untuk melihat versi npm yang terinstall
  npm -v
 
+![SS hasil versi node js dan npm](https://user-images.githubusercontent.com/62318055/76928095-140e5480-6913-11ea-95f9-6eb9ce03f656.PNG)
 
 
