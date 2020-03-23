@@ -1,4 +1,5 @@
 **1. Instalasi Angular**
+
 Ketikan Npm install -g @angular/cli pada CLI
 Kemudian akan muncul pilihan y/n 
 Lalu tunggu proses instalasi,.
