@@ -2,7 +2,7 @@
 
 1.Pertama buka cmd kemudian masuk pada folder yang sudah dibuat kemarin “tekweb”, kemudian ketikan ng serve untuk membuka web localhost:4200.
 2.Setelah itu ketikan “ ng generate component pages/home”
-
+[1](https://user-images.githubusercontent.com/62318055/77916218-ed60fe00-72c2-11ea-95d2-63e55ec44543.PNG)
 
 
 3.Membuat link URL yang kan digunakan untuk mengarahkan ke halam yang akan dibuat nanti.
